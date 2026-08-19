@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2420" viewBox="0 0 1800 2420">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#263238"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102027" flood-opacity="0.16"/>
+    </filter>
+    <style>
+      .title { font: 700 30px Georgia, 'Times New Roman', serif; fill: #17212b; }
+      .subtitle { font: 19px Georgia, 'Times New Roman', serif; fill: #4b5563; }
+      .lane { font: 700 22px Georgia, 'Times New Roman', serif; fill: #17212b; }
+      .box { font: 18px Arial, sans-serif; fill: #17212b; text-anchor: middle; }
+      .small { font: 15px Arial, sans-serif; fill: #17212b; text-anchor: middle; }
+      .label { font: 700 16px Arial, sans-serif; fill: #455a64; }
+    </style>
+  </defs>
+
+  <rect width="1800" height="2420" fill="#ffffff"/>
+  <text x="900" y="56" class="title" text-anchor="middle">2.4.2.1 Current Workflow of the DSA</text>
+  <text x="900" y="92" class="subtitle" text-anchor="middle">Existing manual tutor-referral process handled by the Department of Student Affairs, MSU</text>
+
+  <rect x="105" y="145" width="1590" height="2174" fill="#fff" stroke="#263238" stroke-width="4"/>
+  <rect x="107" y="147" width="528" height="74" fill="#e8f1f5"/>
+  <rect x="635" y="147" width="530" height="74" fill="#f5eee6"/>
+  <rect x="1165" y="147" width="528" height="74" fill="#e8f3e6"/>
+  <line x1="635" y1="145" x2="635" y2="2319" stroke="#263238" stroke-width="3"/>
+  <line x1="1165" y1="145" x2="1165" y2="2319" stroke="#263238" stroke-width="3"/>
+  <line x1="105" y1="221" x2="1695" y2="221" stroke="#263238" stroke-width="3"/>
+  <text x="370" y="191" class="lane" text-anchor="middle">Student</text>
+  <text x="900" y="191" class="lane" text-anchor="middle">DSA Staff / Secretary</text>
+  <text x="1430" y="191" class="lane" text-anchor="middle">Prospective Tutor</text>
+
+  <g filter="url(#shadow)">
+    <!-- Start -->
+    <ellipse cx="370" cy="280" rx="67" ry="34" fill="#dcefd4" stroke="#77a96b" stroke-width="3"/>
+    <text x="370" y="287" class="box">Start</text>
+
+    <!-- R1 Student -->
+    <rect x="220" y="380" width="300" height="80" rx="14" fill="#fff" stroke="#263238" stroke-width="3"/>
+    <text x="370" y="418" class="box"><tspan x="370" dy="0">Approaches the DSA office</tspan><tspan x="370" dy="25">with an academic concern</tspan></text>
+
+    <!-- R2 DSA + Student -->
+    <rect x="735" y="505" width="330" height="80" rx="14" fill="#fff" stroke="#263238" stroke-width="3"/>
+    <text x="900" y="553" class="box">Issues a priority number</text>
+    <rect x="220" y="505" width="300" height="80" rx="14" fill="#fff" stroke="#263238" stroke-width="3"/>
+    <text x="370" y="553" class="box">Waits to be called</text>
+
+    <!-- R3 DSA -->
+    <rect x="735" y="630" width="330" height="80" rx="14" fill="#fff" stroke="#263238" stroke-width="3"/>
+    <text x="900" y="668" class="box"><tspan x="900" dy="0">Calls the student for</tspan><tspan x="900" dy="25">consultation</tspan></text>
+
+    <!-- R4 DSA -->
+    <rect x="735" y="755" width="330" height="80" rx="14" fill="#fff" stroke="#263238" stroke-width="3"/>
+    <text x="900" y="793" class="box"><tspan x="900" dy="0">Interviews the student and</tspan><tspan x="900" dy="25">records personal information</tspan></text>
+
+    <!-- D1 diamond -->
+    <polygon points="900,880 985,970 900,1060 815,970" fill="#fffdf2" stroke="#263238" stroke-width="3"/>
+    <text x="900" y="963" class="box"><tspan x="900" dy="0">Is a tutor</tspan><tspan x="900" dy="24">needed?</tspan></text>
+
+    <!-- No-branch end -->
+    <ellipse cx="650" cy="970" rx="90" ry="34" fill="#f6dede" stroke="#b0645f" stroke-width="3"/>
+    <text x="650" y="964" class="small"><tspan x="650" dy="0">Assists / refers</tspan><tspan x="650" dy="19">elsewhere (End)</tspan></text>
+
+    <!-- R5 DSA -->
+    <rect x="735" y="1105" width="330" height="80" rx="14" fill="#fff" stroke="#263238" stroke-width="3"/>
+    <text x="900" y="1143" class="box"><tspan x="900" dy="0">Identifies a suitable</tspan><tspan x="900" dy="25">tutor for the subject</tspan></text>
+
+    <!-- R6 DSA + Student -->
+    <rect x="735" y="1230" width="330" height="80" rx="14" fill="#fff" stroke="#263238" stroke-width="3"/>
+    <text x="900" y="1268" class="box"><tspan x="900" dy="0">Contacts the</tspan><tspan x="900" dy="25">prospective tutor</tspan></text>
+    <rect x="220" y="1230" width="300" height="80" rx="14" fill="#fff" stroke="#263238" stroke-width="3"/>
+    <text x="370" y="1268" class="box"><tspan x="370" dy="0">Waits while DSA</tspan><tspan x="370" dy="25">looks for a tutor</tspan></text>
+
+    <!-- R7 Tutor -->
+    <rect x="1265" y="1355" width="330" height="80" rx="14" fill="#fff" stroke="#263238" stroke-width="3"/>
+    <text x="1430" y="1393" class="box"><tspan x="1430" dy="0">Reviews the</tspan><tspan x="1430" dy="25">student's request</tspan></text>
+
+    <!-- D2 diamond -->
+    <polygon points="1430,1480 1515,1570 1430,1660 1345,1570" fill="#fffdf2" stroke="#263238" stroke-width="3"/>
+    <text x="1430" y="1563" class="box"><tspan x="1430" dy="0">Willing to</tspan><tspan x="1430" dy="24">assist?</tspan></text>
+
+    <!-- R8 Tutor -->
+    <rect x="1265" y="1705" width="330" height="80" rx="14" fill="#fff" stroke="#263238" stroke-width="3"/>
+    <text x="1430" y="1743" class="box"><tspan x="1430" dy="0">Confirms availability</tspan><tspan x="1430" dy="25">to the DSA</tspan></text>
+
+    <!-- R9 DSA -->
+    <rect x="735" y="1830" width="330" height="80" rx="14" fill="#fff" stroke="#263238" stroke-width="3"/>
+    <text x="900" y="1868" class="box"><tspan x="900" dy="0">Informs the student</tspan><tspan x="900" dy="25">about the tutor (referral)</tspan></text>
+
+    <!-- R10 Student -->
+    <rect x="220" y="1955" width="300" height="80" rx="14" fill="#fff" stroke="#263238" stroke-width="3"/>
+    <text x="370" y="1993" class="box"><tspan x="370" dy="0">Receives the tutor's</tspan><tspan x="370" dy="25">contact details</tspan></text>
+
+    <!-- R11 Student -->
+    <rect x="220" y="2080" width="300" height="80" rx="14" fill="#fff" stroke="#263238" stroke-width="3"/>
+    <text x="370" y="2118" class="box"><tspan x="370" dy="0">Coordinates directly</tspan><tspan x="370" dy="25">with the tutor</tspan></text>
+
+    <!-- End -->
+    <ellipse cx="370" cy="2245" rx="67" ry="34" fill="#dcefd4" stroke="#77a96b" stroke-width="3"/>
+    <text x="370" y="2252" class="box">End</text>
+  </g>
+
+  <g fill="none" stroke="#263238" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="370" y1="314" x2="370" y2="380"/>
+    <path d="M370 460 V495 H900 V505"/>
+    <path d="M735 545 H520"/>
+    <line x1="900" y1="585" x2="900" y2="630"/>
+    <line x1="900" y1="710" x2="900" y2="755"/>
+    <line x1="900" y1="835" x2="900" y2="880"/>
+    <path d="M815 970 H740"/>
+    <line x1="900" y1="1060" x2="900" y2="1105"/>
+    <line x1="900" y1="1185" x2="900" y2="1230"/>
+    <path d="M1065 1270 H1200 V1395 H1265"/>
+    <path d="M735 1270 H520"/>
+    <line x1="1430" y1="1435" x2="1430" y2="1480"/>
+    <path d="M1345 1570 H1150 V1145 H1065"/>
+    <line x1="1430" y1="1660" x2="1430" y2="1705"/>
+    <path d="M1265 1745 H1150 V1870 H1065"/>
+    <path d="M735 1870 H600 V1995 H520"/>
+    <line x1="370" y1="2035" x2="370" y2="2080"/>
+    <line x1="370" y1="2160" x2="370" y2="2211"/>
+  </g>
+  <text x="778" y="950" class="label">No</text>
+  <text x="915" y="1085" class="label">Yes</text>
+  <text x="1210" y="1555" class="label">No – try another tutor</text>
+  <text x="1445" y="1685" class="label">Yes</text>
+  <text x="900" y="2380" class="subtitle" text-anchor="middle" font-style="italic">Figure 2.4.2.1 Current Workflow of DSA</text>
+</svg>
